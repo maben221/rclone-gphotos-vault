@@ -1,0 +1,17 @@
+# Compiled binaries & build outputs
+*.exe
+rclone-gphotos-vault
+rclone
+dist/
+build/
+
+# SQLite caches & temp files
+*.db
+*.db-wal
+*.db-shm
+*.tmp
+*.log
+
+# Keep the embedded carrier MP4, ignore test MP4s
+*.mp4
+!backend/gphotosmobile/vault_carrier.mp4
